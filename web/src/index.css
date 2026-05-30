@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Grayscale */
+  --color-gray-100: #f9f9fb;
+  --color-gray-200: #e4e6ec;
+  --color-gray-300: #cdcfd5;
+  --color-gray-400: #74798b;
+  --color-gray-500: #4d505c;
+  --color-gray-600: #1f2025;
+  --color-white: #ffffff;
+
+  /* Brand */
+  --color-blue-base: #2c46b1;
+  --color-blue-dark: #2c4091;
+
+  /* Feedback */
+  --color-danger: #b12c4d;
+
+  /* Fonts */
+  --font-sans: 'Open Sans', system-ui, sans-serif;
+  --font-display: 'Quicksand', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html,
+  body,
+  #root {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-gray-200 font-sans text-gray-600 antialiased;
+  }
+}

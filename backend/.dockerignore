@@ -1,0 +1,21 @@
+node_modules
+dist
+npm-debug.log*
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Git / CI / editors
+.git
+.github
+.vscode
+.claude
+
+# Local / docs / tests artifacts
+docker
+docs
+*.md
+.DS_Store
+coverage
